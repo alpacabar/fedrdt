@@ -1,0 +1,10 @@
+.venv/
+wandb/
+*.pth
+*.pt
+*.h5
+*.so
+*.wandb
+*.log
+data/
+__pycache__/
